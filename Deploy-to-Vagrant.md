@@ -14,7 +14,7 @@ It will copy a clean machine image, and boot it up, without install any denpency
 
 ## SSH forward agent
 
-Before login to virtual machine, we need to prepare ssh-key chain. For more SSH forward agent knowledge, see https://help.github.com/articles/using-ssh-agent-forwarding .
+Before login to virtual machine, we need to prepare ssh-key chain. For more SSH forward agent knowledge, read https://help.github.com/articles/using-ssh-agent-forwarding .
 
 Run in console:
 
@@ -67,7 +67,7 @@ NOTICE: for security reason, you need to change secret key in secrets.yml file i
 Run this command:
 
 ```
-vagrant@vagrant-dev/vagrant $ cap deploy
+vagrant@vagrant-dev/vagrant $ cap vagrant_web deploy
 ```
 
 It will auto login web machine, clone codes from git repo, create app directory, link config file, start app server.
@@ -78,4 +78,4 @@ Open browser in host machine, type http://192.168.33.10 , campo should be runnin
 
 Deployment actions can be change by editing `config/deploy.rb`. And provision actions is define in `lib/capistrano/tasks/provision.rake`.
 
-More knowledge for `cap`, please see http://capistranorb.com/ .
+More knowledge for `cap`, please read http://capistranorb.com/ .
