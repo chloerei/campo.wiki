@@ -7,3 +7,7 @@ For deployment
 
 - [[Deploy to Vagrant]] (For test)
 - [[Deploy to VPS]]
+
+Settings
+
+- [[Campo Settings]]
