@@ -10,7 +10,7 @@ Run in console:
 ~/campo $ vagrant up web
 ```
 
-It will copy a clean machine image, and boot it up, without install any denpency yet, like a vps.
+It will copy a clean machine image, and boot it up, without install any denpency, like a vps.
 
 ## SSH forward agent
 
