@@ -1,6 +1,6 @@
 Assuming you have read [[Development with Vagrant]] before.
 
-Campo's Vagrantfile define two virtual machines, one for development, one for deployment. It's better for test deployment in vagrant - it's free.
+Campo's Vagrantfile define two virtual machines, one for development, one for deployment. It's better to test deployment in vagrant - it's fast and free.
 
 ## Boot Vagrant
 
