@@ -23,12 +23,12 @@ $ ssh-add
 $ ssh-add ~/.vagrant.d/insecure_private_key
 ```
 
-First line command allow us use personal ssh key to access github.com, second line command allow us use vagrant default ssh key to access vagrant web machine through dev machine.
+First command allow us use personal ssh key to access github.com, second command allow us use vagrant default ssh key to access vagrant web machine.
 
-Workflow looks like:
+Workflow looks like this:
 
 ```
-host -> dev machine -> web machine(by vagrant default key) -> github.com(by persional key)
+host -> dev machine -> web machine(by vagrant default key) -> github.com(by person key)
 ```
 
 ## Login dev machine
