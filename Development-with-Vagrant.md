@@ -1,4 +1,4 @@
-It's recommend to use [vagrant](http://www.vagrantup.com/) to setup develop environment, it can separate your host machine from all develpement denpendency and keep your OS clean. If you don't care about this, see [[Development without vagrant]].
+It's recommend to use [vagrant](http://www.vagrantup.com/) to setup develop environment, it can separate your host machine from all develpement denpendency and keep your OS clean. If you don't care about this, read [[Development without vagrant]].
 
 ## 1. Install Vagrant
 
@@ -10,7 +10,7 @@ Download and install VirtualBox for your OS in https://www.virtualbox.org/wiki/D
 
 ## 3. Clone Source Code
 
-Assuming you have installed git, or you will want to see https://help.github.com/articles/set-up-git .
+Assuming you have installed git, or you will want to read https://help.github.com/articles/set-up-git .
 
 Run this command(after `$`) in your workspace directory:
 
