@@ -10,4 +10,4 @@ For deployment
 
 Settings
 
-- [[Campo Settings]]
+- [[Settings]]
