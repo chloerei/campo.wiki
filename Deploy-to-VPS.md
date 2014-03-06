@@ -36,7 +36,7 @@ cap production deploy:upload_config # edit your app config in /var/www/campo/sha
 cap production deploy # done!
 ```
 
-Open browser, visit your domain or ip of machine, you will see Campo is running.
+Open browser, visit your domain or ip of server, you will see Campo is running.
 
 ## Update deploy
 
