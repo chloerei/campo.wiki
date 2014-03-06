@@ -48,4 +48,4 @@ cap production deploy
 
 Enjoy!
 
-You will want to see [[Campo Settings]] next step.
+You will want to see [[Settings]] next step.
