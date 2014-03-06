@@ -55,7 +55,7 @@ Start railse server:
 vagrant@vagrant-dev:/vagrant$ rails s
 ```
 
-Then open browser in host machine, type url [http://localhost:3000](http://localhost:3000), you will see campo is running.
+Then open browser in host machine, visit [http://localhost:3000](http://localhost:3000), you will see campo is running.
 
 ## 6. Guard for livereload
 
