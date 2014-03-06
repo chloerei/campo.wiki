@@ -16,4 +16,4 @@ After install, start Rails server:
 ~/campo $ rails s
 ```
 
-Open browser, type [http://localhost:3000](http://localhost:3000) .
+Open browser, visit [http://localhost:3000](http://localhost:3000) .
