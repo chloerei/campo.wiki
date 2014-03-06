@@ -1,1 +1,9 @@
-Welcome to the campo wiki!
+For development:
+
+- [[Development with Vagrant]] (Recommend)
+- [[Development without Vagrant]]
+
+For deployment
+
+- [[Deploy to Vagrant]] (For test)
+- [[Deploy to VPS]]
