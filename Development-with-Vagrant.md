@@ -1,3 +1,5 @@
+It's recommend to use [vagrant](http://www.vagrantup.com/) to setup develop environment, it can separate your host machine from all develpement denpendency and keep your OS clean. If you don't care about this, see [[Development without vagrant]].
+
 ## 1. Install Vagrant
 
 Download and install Vagrant for your OS in http://www.vagrantup.com/downloads.html .
