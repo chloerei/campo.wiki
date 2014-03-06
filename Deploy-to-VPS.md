@@ -7,7 +7,7 @@ You need to buy a VPS to deploy campo. Two options here:
 1. Linode referral link by Rei https://www.linode.com/?r=ae2ac95980b5d7318ccd6daf7ca16aad3efb1118
 2. Digitalocean referral link by Rei https://www.digitalocean.com/?refcode=d8d2d46dd664
 
-Campo require a least 1 GB memory.
+Campo require a least 1 GB memory, recommend Ubuntu 12.04 LTS, or you need to write your own deploy script.
 
 ## Prepare user account
 
