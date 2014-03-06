@@ -72,7 +72,7 @@ vagrant@vagrant-dev/vagrant $ cap vagrant_web deploy
 
 It will auto login web machine, clone codes from git repo, create app directory, link config file, start app server.
 
-Open browser in host machine, type http://192.168.33.10 , campo should be running there.
+Open browser in host machine, visit http://192.168.33.10 , campo should be running there.
 
 ## Config deploy script
 
