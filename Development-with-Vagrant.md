@@ -49,7 +49,7 @@ vagrant@vagrant-dev:~$ cd /vagrant
 
 `/vagrant` directory in guest machine is sync with `campo/` directory in host machine.
 
-Start railse server:
+Start rails server:
 
 ```
 vagrant@vagrant-dev:/vagrant$ rails s
