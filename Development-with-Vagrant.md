@@ -63,7 +63,7 @@ Start rails server:
 vagrant@vagrant-dev:/vagrant$ rails s
 ```
 
-Then open browser in host machine, visit [http://localhost:3000](http://localhost:3000), you will see campo is running.
+Then open browser in host machine, visit [http://192.168.33.10:3000](http://192.168.33.10:3000), you will see campo is running.
 
 ## Coding, commit and push
 
