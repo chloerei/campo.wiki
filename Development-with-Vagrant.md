@@ -4,6 +4,14 @@ It's recommend to use [vagrant](http://www.vagrantup.com/) to setup develop envi
 
 Download and install Vagrant for your OS in http://www.vagrantup.com/downloads.html .
 
+NOTICE:
+
+For performance reason, vagrant machine require nfs service (http://docs.vagrantup.com/v2/synced-folders/nfs.html). You must install nfs service in your host machine:
+
+- Mac, already installed, nothing to do.
+- Linux, `apt-get install nfs-kernel-server` for ubuntu, or depends on your distro.
+- Windows, not support nfs, vagrant will ignore it, that mean development performance in windows will be slow.
+
 ## Install VirtualBox
 
 Download and install VirtualBox for your OS in https://www.virtualbox.org/wiki/Downloads .
