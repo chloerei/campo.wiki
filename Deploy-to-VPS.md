@@ -26,7 +26,7 @@ Edit `config/deploy/production.rb`, add your server specific config here, a mini
 server 'YOU_DOMAIN_OR_IP', user: 'DEPLOY_USER', roles: %w{web app db}
 ```
 
-## Excute deploy
+## Execute deploy
 
 Run in console:
 
