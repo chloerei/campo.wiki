@@ -25,7 +25,7 @@ server 'example.com', roles: %w( web app db ), user: 'deploy'
 Run this on local:
 
 ```
-campo $ cap production deploy
+~/campo $ cap production deploy
 ```
 
 After deploy finishied, open http://example.com, campo should running.
