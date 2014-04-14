@@ -35,6 +35,8 @@ Cd to proejct directory:
 
 ```
 ~ $ cd /vagrant
+/vagrant $ ls
+app bin ...
 ```
 
 ## Setup
@@ -52,4 +54,4 @@ This script will install all dependency.
 /vagrant $ rails s
 ```
 
-Then open http://192.168.33.10:3000 (or http://localhost:3000 if you install in host), you will campo is running. 
+Then open http://192.168.33.10:3000 (or http://localhost:3000 if you install in host), you will see campo is running. 
