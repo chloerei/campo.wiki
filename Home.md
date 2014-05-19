@@ -8,6 +8,6 @@
 
 ## Who use it
 
-http://codecampo.com/
-http://railsgirlschina.com/
-https://selfstore.io/
+- http://codecampo.com/
+- http://railsgirlschina.com/
+- https://selfstore.io/
