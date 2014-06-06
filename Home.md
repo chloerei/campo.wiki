@@ -6,8 +6,9 @@
 
 [[Deploy to VPS]]
 
-## Who use it
+## Who using it
 
 - http://codecampo.com/
-- http://railsgirlschina.com/
 - https://selfstore.io/
+- http://railsgirlschina.com/
+- http://swiftist.org/
