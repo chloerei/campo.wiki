@@ -5,6 +5,7 @@
 ## Deployment
 
 [[Deploy to VPS]]
+[[Security]]
 
 ## Who using it
 
