@@ -4,8 +4,8 @@
 
 ## Deployment
 
-[[Deploy to VPS]]
-[[Security]]
+- [[Deploy to VPS]]
+- [[Security]]
 
 ## Who using it
 
