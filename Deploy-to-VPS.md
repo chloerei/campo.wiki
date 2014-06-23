@@ -29,3 +29,7 @@ Run this on local:
 ```
 
 After deploy finishied, open http://example.com, campo should running.
+
+## Security Tips
+
+Go [[Security]] page.
