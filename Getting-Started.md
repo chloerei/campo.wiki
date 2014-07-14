@@ -5,7 +5,7 @@
 ~ $ cd campo
 ```
 
-> Tl;dr: Run ./script/setup.sh to setup all denpendency, and develop like normal Rails app.
+> Tl;dr: Run ./script/setup_dev.sh to setup all denpendency, and develop like normal Rails app.
 
 ## Setup Vagrant (optional)
 
@@ -42,7 +42,7 @@ app bin ...
 ## Setup
 
 ```
-/vagrant $ ./script/setup.sh
+/vagrant $ ./script/setup_dev.sh
 ```
 
 This script will install all dependency.
@@ -50,7 +50,6 @@ This script will install all dependency.
 ## Boot server
 
 ```
-/vagrant $ rake db:schema:load
 /vagrant $ rails s
 ```
 
