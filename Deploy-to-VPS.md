@@ -5,7 +5,7 @@ Run this on server:
 ```
 yourserver:~ $ git clone git@github.com:chloerei/campo.git
 yourserver:~ $ cd campo
-yourserver:~/campo $ ./script/setup.sh
+yourserver:~/campo $ ./script/setup_server.sh
 ```
 
 This will install all dependency and prepare deploy directory for deploy.
