@@ -9,7 +9,7 @@
 
 ## Setup Vagrant (optional)
 
-Recommend use vagrant(Virtuan Machine) to setup development environment, if you want to setup in host machine, skip this section.
+Recommend use vagrant(Virtual Machine) to setup development environment, if you want to setup in host machine, skip this section.
 
 ### Install Vagrant
 
